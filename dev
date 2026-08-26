@@ -1,0 +1,13 @@
+cat > webapp/index.html <<'EOF'
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Devops project</title>
+</head>
+<body>
+ <h1>welcome to my Devops project</h1>
+ <p>Deployed using docker and jenkins.</p>
+</body>
+</html>
+EOF
+
